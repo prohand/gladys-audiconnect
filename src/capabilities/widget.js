@@ -15,6 +15,7 @@
 import { createLogger, WIDGET_COLORS } from '@gladysassistant/integration-sdk';
 import { carIds, featuresOf } from '../devices/car.js';
 import { ACTION_MESSAGES, failed } from '../messages.js';
+import { dateFormatter } from '../dateFormatter.js';
 
 const logger = createLogger({ name: 'widget' });
 
@@ -95,7 +96,7 @@ export function formatReportTime(iso, language) {
     return '—';
   }
   try {
-    return new Intl.DateTimeFormat(language || 'en', {
+    return dateFormatter(language || 'en', {
       dateStyle: 'short',
       timeStyle: 'short',
       timeZone: process.env.TZ || 'Europe/Paris',
