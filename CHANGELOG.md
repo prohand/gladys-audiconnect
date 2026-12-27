@@ -10,6 +10,8 @@ Release.
 
 ## [Unreleased]
 
+## [0.1.5] - 2026-12-27
+
 ### Fixed
 
 - Memory growth: the date formatters are now reused instead of being created again for every date, which could fill the memory of the container over time.
@@ -76,7 +78,8 @@ Release.
   requests), Release, image build and GitHub release workflows, Dependabot.
 - `SECURITY.md`, `CHANGELOG.md` and `CLAUDE.md`.
 
-[Unreleased]: https://github.com/prohand/gladys-audiconnect/compare/v0.1.4...HEAD
+[Unreleased]: https://github.com/prohand/gladys-audiconnect/compare/v0.1.5...HEAD
+[0.1.5]: https://github.com/prohand/gladys-audiconnect/compare/v0.1.4...v0.1.5
 [0.1.4]: https://github.com/prohand/gladys-audiconnect/compare/v0.1.3...v0.1.4
 [0.1.3]: https://github.com/prohand/gladys-audiconnect/compare/v0.1.2...v0.1.3
 [0.1.2]: https://github.com/prohand/gladys-audiconnect/compare/v0.1.1...v0.1.2
