@@ -10,6 +10,10 @@ Release.
 
 ## [Unreleased]
 
+### Fixed
+
+- Memory growth: the date formatters are now reused instead of being created again for every date, which could fill the memory of the container over time.
+
 ## [0.1.4] - 2026-12-22
 
 - Maintenance release, no functional change.
